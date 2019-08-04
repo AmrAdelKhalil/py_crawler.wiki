@@ -3,6 +3,10 @@ Run the following commands:
 ```
 git clone https://github.com/AmrAdelKhalil/py_crawler.git && cd py_crawler
 ```
+then
+```
+docker-compose up --build
+```
 
 ## Requirements to get things work
 * docker & docker-compose
